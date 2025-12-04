@@ -1,0 +1,7 @@
+C:\Users\Alvaro\Downloads\ReservaCafeteria\ReservaCafeteria\bin\Debug\ReservaCafeteria.exe.config
+C:\Users\Alvaro\Downloads\ReservaCafeteria\ReservaCafeteria\bin\Debug\ReservaCafeteria.exe
+C:\Users\Alvaro\Downloads\ReservaCafeteria\ReservaCafeteria\bin\Debug\ReservaCafeteria.pdb
+C:\Users\Alvaro\Downloads\ReservaCafeteria\ReservaCafeteria\obj\Debug\ReservaCafeteria.csproj.AssemblyReference.cache
+C:\Users\Alvaro\Downloads\ReservaCafeteria\ReservaCafeteria\obj\Debug\ReservaCafeteria.csproj.CoreCompileInputs.cache
+C:\Users\Alvaro\Downloads\ReservaCafeteria\ReservaCafeteria\obj\Debug\ReservaCafeteria.exe
+C:\Users\Alvaro\Downloads\ReservaCafeteria\ReservaCafeteria\obj\Debug\ReservaCafeteria.pdb
